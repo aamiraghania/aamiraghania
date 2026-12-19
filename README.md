@@ -27,7 +27,7 @@ I'm a Business Information Systems student who is passionate about exploring the
 
 I enjoy learning how technology can transform data into meaningful insights and how software solutions can help solve real-world problems.
 
-- 📊 Interested in Data Analytics, Data Science, and Business Intelligence.
+- 📊 Interested in Data Analytics and Business Intelligence.
 - 💻 Exploring Web Development and Information Systems Development.
 - 🧠 Enjoy learning, problem-solving, and building digital solutions.
 - 🌱 Always learning and improving my technical skills.
