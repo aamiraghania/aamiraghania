@@ -38,7 +38,6 @@ I enjoy learning how technology can transform data into meaningful insights and 
 
 <img src="https://img.shields.io/badge/Data%20Analytics-2563EB?style=for-the-badge&logo=googleanalytics&logoColor=white" />
 <img src="https://img.shields.io/badge/Business%20Intelligence-7C3AED?style=for-the-badge&logo=powerbi&logoColor=white" />
-<img src="https://img.shields.io/badge/Data%20Science-0891B2?style=for-the-badge&logo=databricks&logoColor=white" />
 <img src="https://img.shields.io/badge/Web%20Development-0F766E?style=for-the-badge&logo=html5&logoColor=white" />
 <img src="https://img.shields.io/badge/Information%20Systems-475569?style=for-the-badge&logo=googlecloud&logoColor=white" />
 
