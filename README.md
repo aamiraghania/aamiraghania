@@ -3,7 +3,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2563EB,50:7C3AED,100:06B6D4&height=220&section=header&text=Hello,%20World!&fontSize=55&fontColor=ffffff&fontAlignY=35&desc=Welcome%20to%20my%20GitHub%20Profile&descAlignY=55&animation=fadeIn" width="100%" />
 
-# Hi, I'm Aamira Faheema Ghania 👋
+# Hi, I'm Aamira Faheema Ghania
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Business+Information+Systems+Student;Interested+in+Data+%26+Technology;Exploring+Information+Systems+Development;Turning+Ideas+into+Digital+Solutions" alt="Typing SVG" />
 
