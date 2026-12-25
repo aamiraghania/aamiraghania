@@ -21,7 +21,7 @@
 
 ---
 
-## 🚀 About Me
+## About Me
 
 I'm a Business Information Systems student who is passionate about exploring the intersection of **data, technology, and information systems**.
 
@@ -32,7 +32,7 @@ I enjoy learning how technology can transform data into meaningful insights and 
 - 🧠 Enjoy learning, problem-solving, and building digital solutions.
 - 🌱 Always learning and improving my technical skills.
 
-## 🎯 Areas of Interest
+## Areas of Interest
 
 <div align="center">
 
@@ -43,7 +43,7 @@ I enjoy learning how technology can transform data into meaningful insights and 
 
 </div>
 
-## 💻 Technologies & Tools
+## Technologies & Tools
 
 <div align="center">
 
@@ -78,7 +78,7 @@ I enjoy learning how technology can transform data into meaningful insights and 
 </div>
 
 
-## 📂 Featured Projects
+## Featured Projects
 
 <div align="center">
   <img src="https://img.shields.io/badge/DATA_ANALYTICS-2563EB?style=flat-square&logo=googleanalytics&logoColor=white" />
@@ -143,7 +143,7 @@ I enjoy learning how technology can transform data into meaningful insights and 
 
 <br>
 
-## 📈 GitHub Activity
+## GitHub Activity
 
 <div align="center">
 
@@ -155,7 +155,7 @@ I enjoy learning how technology can transform data into meaningful insights and 
 
 </div>
 
-## 🤝 Let's Connect!
+## Let's Connect!
 
 <div align="center">
 
