@@ -11,12 +11,12 @@
 
 <div align="center">
 
-<a href="https://github.com/aamiraghania">
-  <img src="https://img.shields.io/badge/-VIEW%20GITHUB-2563EB?style=for-the-badge&logo=github&logoColor=white" alt="View GitHub" />
+<a href="https://github.com/aamiraghania" style="text-decoration: none; border: 0;">
+  <img src="https://img.shields.io/badge/-VIEW%20GITHUB-2563EB?style=for-the-badge&logo=github&logoColor=white" alt="View GitHub" style="display: block; border: 0;" />
 </a>
 &nbsp;&nbsp;
-<a href="https://www.linkedin.com/in/aamira-faheema-ghania">
-  <img src="https://img.shields.io/badge/-CONNECT%20LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect LinkedIn" />
+<a href="https://www.linkedin.com/in/aamira-faheema-ghania" style="text-decoration: none; border: 0;">
+  <img src="https://img.shields.io/badge/-CONNECT%20LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect LinkedIn" style="display: block; border: 0;" />
 </a>
 
 </div>
