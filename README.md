@@ -171,14 +171,6 @@ I'm always open to learning, collaborating, and connecting with people in techno
 
 <br/><br/>
 
-<p align="center">
-  <img
-    src="./walking_green_pixel_dino.gif"
-    width="180"
-    alt="Cute walking green pixel dinosaur"
-  />
-</p>
-
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2563EB,50:7C3AED,100:06B6D4&height=120&section=footer" width="100%" />
 
 </div>
